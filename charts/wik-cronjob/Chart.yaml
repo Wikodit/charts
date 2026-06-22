@@ -4,11 +4,9 @@ description: Quick start for a all-in-one cronjob
 type: application
 version: 0.1.0
 appVersion: "0.1.0"
-
 home: https://github.com/wikodit/charts
 sources:
   - https://github.com/wikodit/charts
-
 maintainers:
   - name: Wikodit
     url: https://github.com/wikodit
@@ -16,12 +14,10 @@ maintainers:
     email: anthony@wikodit.fr
   - name: Jérémy Trufier
     email: jeremy@wikodit.fr
-
 keywords:
   - wikodit
   - cronjob
   - scheduled
   - job
-
 annotations:
   artifacthub.io/license: MIT
