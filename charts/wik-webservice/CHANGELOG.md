@@ -1,4 +1,15 @@
 
+## [wik-webservice-v0.7.7](https://github.com/wikodit/charts/compare/wik-webservice-v0.7.6...wik-webservice-v0.7.7) - 2026-07-07
+
+### Bug Fixes
+
+* **wik-webservice:** omit replicas in deployment if HPA is enabled
+
+### Chores
+
+* **wik-webservice:** release v0.7.6 [skip ci]
+
+
 ## [wik-webservice-v0.7.6](https://github.com/wikodit/charts/compare/wik-webservice-v0.7.5...wik-webservice-v0.7.6) - 2026-06-08
 
 ### Bug Fixes
