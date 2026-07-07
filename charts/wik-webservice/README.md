@@ -1037,3 +1037,4 @@ webservice:
 | Wikodit |  | <https://github.com/wikodit> |
 | Anthony Domingue | <anthony@wikodit.fr> |  |
 | Jeremy Trufier | <jeremy@wikodit.fr> |  |
+| Yaniss Loisel | <yaniss@wikodit.fr> |  |

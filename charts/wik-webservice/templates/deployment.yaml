@@ -14,7 +14,11 @@ metadata:
     pod-security.kubernetes.io/warn: {{ .Values.podSecurityStandard.level }}
 {{ end }}
 spec:
+  {{- /* When the HPA owns scaling, omitting replicas prevents every (ArgoCD/helm) apply
+    from resetting the HPA-managed count (scale-up would be reverted on each sync) */}}
+  {{- if not .Values.horizontalPodAutoscaler.enabled }}
   replicas: {{ .Values.webservice.replicas }}
+  {{- end }}
   revisionHistoryLimit: {{ .Values.webservice.revisionHistoryLimit }}
   selector:
     matchLabels:
