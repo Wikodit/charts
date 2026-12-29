@@ -1,4 +1,15 @@
 
+## [wik-webservice-v0.8.0](https://github.com/wikodit/charts/compare/wik-webservice-v0.7.7...wik-webservice-v0.8.0) - 2026-12-29
+
+### Chores
+
+* **wik-webservice:** release v0.7.7 [skip ci]
+
+### Features
+
+* **wik-webservice:** support existing secrets
+
+
 ## [wik-webservice-v0.7.7](https://github.com/wikodit/charts/compare/wik-webservice-v0.7.6...wik-webservice-v0.7.7) - 2026-07-07
 
 ### Bug Fixes
