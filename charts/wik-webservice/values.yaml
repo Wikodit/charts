@@ -98,6 +98,11 @@ webservice:
     # sealedSecrets must be enabled to use encrypted
     encrypted: ""
 
+  # Existing registry secrets (kubernetes.io/dockerconfigjson), e.g. managed by External Secrets.
+  # When set, imagePullAuth is ignored and no registry secret is created
+  imagePullSecrets: []
+    # - name: my-registry
+
   # Override container command and args
   # command:
   #   - /bin/sh
@@ -338,6 +343,9 @@ webservice:
     # If using general.sealedSecrets, encrypted value must be used for secret
     secret: {}
       # SECRET_VAR: value or encryptedValue
+    # Name of an existing Secret loaded as environment variables, e.g. managed by External Secrets.
+    # Also available in the env of additionalContainers and initContainers
+    existingSecret: ""
 
   nodeSelector: {}
     # kubernetes.io/os: linux

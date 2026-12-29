@@ -434,6 +434,8 @@ webservice:
 |-----------|-------------|---------|
 | `webservice.env.plaintext` | Plain environment variables (stored in ConfigMap) | `{}` |
 | `webservice.env.secret` | Secret environment variables (stored in Secret/SealedSecret) | `{}` |
+| `webservice.env.existingSecret` | Name of an existing Secret loaded as environment variables (also in `additionalContainers[].env` and `initContainers[].env`) | `""` |
+| `webservice.imagePullSecrets` | Existing registry secrets; when set, `imagePullAuth` is ignored | `[]` |
 
 ### Volumes
 
@@ -977,6 +979,7 @@ webservice:
 | webservice.containerSecurityContext | object | `{}` |  |
 | webservice.dnsConfig | object | `{}` |  |
 | webservice.enableServiceLinks | bool | `false` |  |
+| webservice.env.existingSecret | string | `""` |  |
 | webservice.env.plaintext | object | `{}` |  |
 | webservice.env.secret | object | `{}` |  |
 | webservice.hostAliases | list | `[]` |  |
@@ -998,6 +1001,7 @@ webservice:
 | webservice.imagePullAuth.registry | string | `""` |  |
 | webservice.imagePullAuth.username | string | `""` |  |
 | webservice.imagePullPolicy | string | `"Always"` |  |
+| webservice.imagePullSecrets | list | `[]` |  |
 | webservice.ingress.annotations | object | `{}` |  |
 | webservice.ingress.className | string | `""` |  |
 | webservice.ingress.enabled | bool | `false` |  |

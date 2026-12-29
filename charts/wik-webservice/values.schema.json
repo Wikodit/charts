@@ -40,6 +40,19 @@
             }
           }
         },
+        "imagePullSecrets": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name"],
+            "properties": {
+              "name": {
+                "type": "string"
+              }
+            }
+          },
+          "default": []
+        },
         "hosts": {
           "type": "array",
           "items": {
@@ -313,6 +326,10 @@
             "secret": {
               "type": "object",
               "default": {}
+            },
+            "existingSecret": {
+              "type": "string",
+              "default": ""
             }
           }
         },
